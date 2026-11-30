@@ -1,6 +1,6 @@
-playwright==1.62.0
+playwright==1.65.2
 ruff
 mypy
-pydantic-settings>=2.15.0
+pydantic-settings>=2.16.3
 pytest
 pytest-cov
