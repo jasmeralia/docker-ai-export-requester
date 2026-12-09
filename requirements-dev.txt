@@ -1,4 +1,4 @@
-playwright==1.65.2
+playwright==1.65.3
 ruff
 mypy
 pydantic-settings>=2.16.3
