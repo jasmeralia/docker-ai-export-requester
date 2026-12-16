@@ -1,2 +1,2 @@
-playwright==1.65.3
+playwright==1.66.0
 pydantic-settings>=2.16.4
